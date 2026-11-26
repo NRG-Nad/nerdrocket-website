@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — Nerdrocket Games</title>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    // Send links to the old Squarespace pages to the matching section.
+    var map = { "/games": "/#games", "/about": "/#about", "/contact": "/#contact", "/appointments": "/#contact" };
+    var p = location.pathname.replace(/\/+$/, "").toLowerCase();
+    var key = Object.keys(map).find(function (k) { return p === k || p.indexOf(k + "/") === 0; });
+    if (key) location.replace(map[key]);
+  </script>
+</head>
+<body>
+  <main class="wrap page">
+    <h1>Page not found</h1>
+    <p>That page doesn't exist. <a href="/">Go to the home page</a>.</p>
+  </main>
+</body>
+</html>
